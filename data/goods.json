@@ -1,0 +1,6 @@
+{
+  "spices":{"name":"Пряности","icon":"🌶️","base_price":3},
+  "silk":{"name":"Шёлк","icon":"🧵","base_price":5},
+  "elixirs":{"name":"Алхимические эликсиры","icon":"⚗️","base_price":8},
+  "potions":{"name":"Редкие снадобья","icon":"🧪","base_price":12}
+}

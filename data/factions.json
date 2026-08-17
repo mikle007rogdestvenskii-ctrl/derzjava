@@ -1,0 +1,22 @@
+{
+  "nobles": {
+    "name": "Знать",
+    "color": "gold",
+    "description": "Ценит стабильность и традиции."
+  },
+  "merchants": {
+    "name": "Купцы",
+    "color": "amber",
+    "description": "Ценят торговлю и низкие ограничения."
+  },
+  "people": {
+    "name": "Народ",
+    "color": "earth",
+    "description": "Ценит пищу, безопасность и справедливость."
+  },
+  "army": {
+    "name": "Армия",
+    "color": "steel",
+    "description": "Ценит оружие, жалование и победы."
+  }
+}

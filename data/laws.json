@@ -1,0 +1,8 @@
+{
+  "open_trade":{"name":"Открытая торговля","cost":0,"effects":{"gold":2}},
+  "tax_reform":{"name":"Налоговая реформа","cost":60,"effects":{"gold":4,"stability":-1}},
+  "anti_corruption":{"name":"Борьба с коррупцией","cost":100,"effects":{"reputation":4,"gold":-1}},
+  "black_market_tolerance":{"name":"Терпимость к чёрному рынку","cost":80,"effects":{"reputation":-2}},
+  "military_tax":{"name":"Военный налог","cost":90,"effects":{"gold":5,"stability":-4}},
+  "food_subsidy":{"name":"Субсидии хлебу","cost":100,"effects":{"food":4,"stability":5}}
+}

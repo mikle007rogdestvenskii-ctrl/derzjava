@@ -1,0 +1,23 @@
+[application]
+config/name="Держава: Путь Империй"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.5")
+config/icon="res://icon.svg"
+
+[display]
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/size/window_width_override=540
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+
+[autoload]
+Data="*res://scripts/core/Data.gd"
+Game="*res://scripts/core/Game.gd"
+SaveManager="*res://scripts/core/SaveManager.gd"

@@ -1,0 +1,6 @@
+{
+  "monarchy":{"name":"Монархия","change_cost":0},
+  "republic":{"name":"Республика","change_cost":120},
+  "merchant_republic":{"name":"Торговая республика","change_cost":180},
+  "military_state":{"name":"Военное государство","change_cost":180}
+}

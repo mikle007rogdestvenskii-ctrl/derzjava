@@ -1,0 +1,13 @@
+{
+  "bronze":{"name":"Бронзовое дело","cost":40,"desc":"Улучшает производство оружия.","requires":[]},
+  "writing":{"name":"Письменность","cost":55,"desc":"Ускоряет исследования.","requires":[]},
+  "currency":{"name":"Денежное дело","cost":70,"desc":"Увеличивает доход.","requires":["writing"]},
+  "medicine":{"name":"Медицина","cost":85,"desc":"Ускоряет рост населения.","requires":["writing"]},
+  "mining":{"name":"Горное дело","cost":90,"desc":"Увеличивает доход горных провинций.","requires":["bronze"]},
+  "smuggling":{"name":"Тайные пути","cost":95,"desc":"Открывает контрабанду и чёрный рынок.","requires":["currency"]},
+  "hidden_routes":{"name":"Скрытые маршруты","cost":120,"desc":"Снижает риск конфискации.","requires":["smuggling"]},
+  "corruption":{"name":"Тайные связи","cost":150,"desc":"Ещё снижает риск, но вредит репутации.","requires":["hidden_routes"]},
+  "guilds":{"name":"Торговые гильдии","cost":180,"desc":"Повышает доход торговли.","requires":["currency"]},
+  "bureaucracy":{"name":"Бюрократия","cost":200,"desc":"Укрепляет стабильность.","requires":["writing"]},
+  "steel":{"name":"Стальное дело","cost":240,"desc":"Сильно улучшает производство оружия.","requires":["mining","bronze"]}
+}

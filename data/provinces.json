@@ -1,0 +1,9 @@
+{
+  "capital":{"name":"Столица","short":"СТ","owner":"player","income":5,"defense":0,"terrain":"plains"},
+  "north":{"name":"Северные земли","short":"СЕВ","owner":"north","income":4,"defense":5,"terrain":"plains"},
+  "west":{"name":"Западные поля","short":"ЗАП","owner":"neutral","income":3,"defense":2,"terrain":"plains"},
+  "east":{"name":"Речная долина","short":"ВОС","owner":"neutral","income":4,"defense":3,"terrain":"river"},
+  "south":{"name":"Южные рынки","short":"ЮГ","owner":"south","income":6,"defense":6,"terrain":"plains"},
+  "mountain":{"name":"Горные рудники","short":"ГОР","owner":"neutral","income":2,"defense":5,"terrain":"mountain"},
+  "river":{"name":"Великая река","short":"РЕК","owner":"neutral","income":4,"defense":3,"terrain":"river"}
+}
